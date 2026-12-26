@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nisha Yadav portfolio</title>
+<meta name="claude:search" content="Freelance portfolio website of Nisha Yadav, who automates Excel and Google Sheets work. Shows services, five projects, a clickable sample order tracker, experience and contact details. Formal navy and white layout with a working tracker panel at the top. Also: personal site, resume page, hire me page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Red+Hat+Text:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--navy:light-dark(#0b1f4b,#0a1530);--land:light-dark(#fff,#0f1c3a);--tint:light-dark(#f1f4fa,#15264c);--ink:light-dark(#14203a,#e9eef9);--mute:light-dark(#4d5a75,#aebad3);--hot:light-dark(#1d4ed8,#8db0ff);--line:light-dark(#d5dcea,#2b3e69);--on:light-dark(#fff,#0b1f4b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--land);color:var(--ink);font:17px/1.6 "Red Hat Text","Segoe UI",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{font-family:"Red Hat Display","Segoe UI",Arial,sans-serif;line-height:1.15;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(32px,3.7vw,46px)}h2{font-size:clamp(27px,2.8vw,34px);margin-bottom:28px}h3{font-size:20px}button{font-family:inherit}
+a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:6px 20px;background:var(--hot);color:var(--on);font-weight:600;font-size:16px;line-height:1.2;border:0;border-radius:4px;text-decoration:none;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{display:flex;flex-wrap:wrap;gap:0 28px;align-items:center;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}nav b{margin-right:auto;font:700 20px "Red Hat Display",Arial,sans-serif}nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500;font-size:16px}nav a:hover{color:var(--hot)}
+.hero{background:var(--navy);color:#fff}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 64px;align-items:center}
+.say{display:grid;gap:22px;justify-items:start}.say p{max-width:48ch;font-size:18px;color:#d5def2}.hero .btn{background:#fff;color:#0b1f4b}.hero .rw a:not(.btn){color:#fff}.hero a:focus-visible{outline-color:#fff}
+.panel{background:var(--land);color:var(--ink);border-radius:8px;padding:20px}.panel header{display:flex;justify-content:space-between;align-items:center;gap:12px}.panel h2{font-size:19px;margin:0}.panel>p{font-size:14px;color:var(--mute)}
+#bars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0 6px}#bars div{background:var(--tint);border-radius:4px;padding:8px 10px;font-size:13px}#bars b{display:block;font:700 24px/1.2 "Red Hat Display",Arial,sans-serif}
+.or{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) 112px;gap:6px 16px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:15px}.or span{display:block;font-size:14px;color:var(--mute)}.st{display:flex;gap:3px;margin-top:5px}.st i{flex:1;height:6px;border-radius:1px;background:var(--line)}.st i.on{background:var(--hot)}
+.or button{min-height:44px;border:1px solid var(--hot);background:none;color:var(--hot);font-weight:600;font-size:15px;border-radius:4px;cursor:pointer}.or button:hover:enabled{background:var(--tint)}.or button:disabled{border-color:transparent;color:var(--mute);cursor:default}#reset{background:none;border:0;color:var(--hot);font-size:15px;font-weight:600;min-height:44px;padding:0;cursor:pointer}
+@media(max-width:940px){.hero .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){nav{gap:0 20px}nav b{width:100%}.panel{padding:16px}#bars{grid-template-columns:repeat(3,minmax(0,1fr))}.or{grid-template-columns:minmax(0,1fr) 112px}.or>:nth-child(2){grid-row:2}.or>button{grid-row:1/3;grid-column:2}}
+</style>
+<nav aria-label="Main"><b>Nisha Yadav</b><a href="#services">Services</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<header class="hero band"><div class="in"><div class="say">
+<h1>Excel and Google Sheets automation for business operations</h1>
+<p>I am an MIS analyst and developer. I build automated reports, dashboards and order tracking systems for sales, production and dispatch teams.</p>
+<div class="rw"><a class="btn" href="#contact">Discuss a project</a><a href="#projects">View projects</a></div></div>
+<div class="panel" id="demo"><header><h2>Order tracker</h2><button id="reset">Reset</button></header><p>Interactive demo with sample data. Select “Next stage” to move an order.</p><div id="bars" aria-live="polite"></div><div id="orders"></div></div></div></header>
+
+<style>.sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:32px 48px}.sv div{border-top:1px solid var(--line);padding-top:18px}.sv p{margin-top:8px;color:var(--mute)}</style>
+<section class="band" id="services"><div class="in"><h2>Services</h2><div class="sv">
+<div><h3>Excel automation</h3><p>Macros, self-updating MIS reports and management dashboards.</p></div>
+<div><h3>Google Sheets automation</h3><p>Apps Script workflows, scheduled email reports, and form-to-sheet data collection.</p></div>
+<div><h3>Order and task tracking</h3><p>A flow management system (FMS) that shows where each order stands, from enquiry to delivery.</p></div>
+<div><h3>Dashboards</h3><p>Sales, stock and pending-order views in Looker Studio, or as custom web dashboards.</p></div>
+<div><h3>Mobile apps on your data</h3><p>AppSheet apps for field staff and drivers, connected to your existing sheets.</p></div>
+<div><h3>Lead and message integration</h3><p>IndiaMART leads and WhatsApp Cloud API messages connected to your follow-up process.</p></div>
+</div></div></section>
+
+<style>.pj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:8px 48px;padding:28px 0;border-top:1px solid var(--line)}.pj:last-child{padding-bottom:0}.pj small,.xp small{font-size:15px;color:var(--mute);font-weight:500;display:block;margin-top:8px}.pj p+p{margin-top:10px}.pj .t{font-size:15px}.big{font:700 52px/1 "Red Hat Display",Arial,sans-serif;color:var(--hot);display:block;margin-top:12px}@media(max-width:760px){.pj{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band" id="projects" style="background:var(--tint)"><div class="in"><h2>Selected projects</h2>
+<article class="pj"><div><h3>Production automation system</h3><small>Takkar Polychem, March 2025</small><span class="big">80%</span>less manual effort</div><div><p>Calculates each day’s production requirement from stock, sales orders and dispatch records, replacing manual calculation in production scheduling.</p><p>It also brings together machine-wise reports with A1 test, two-roll mill and compression moulding logs.</p><p class="t"><b>Built with</b> Google Sheets, advanced formulas, SQL</p></div></article>
+<article class="pj"><div><h3>IndiaMART integration and order delivery FMS</h3><small>Dadu Enterprises, 2026</small></div><div><p>Connected IndiaMART with the company’s process and automated order delivery tracking through an FMS, solving the problem of following each order to delivery.</p></div></article>
+<article class="pj"><div><h3>Delivery and dispatch app</h3><small>Takkar Polychem, August 2025</small></div><div><p>Assigns deliveries to drivers and shows live job status. Drivers mark jobs complete with proof of delivery and map-based location.</p><p>Every delivery is stored for reporting and audit, which improved tracking and reduced delays.</p><p class="t"><b>Built with</b> AppSheet, SQL</p></div></article>
+<article class="pj"><div><h3>Sales automation dashboard</h3><small>Takkar Polychem, January 2025</small></div><div><p>A sales pipeline for incoming, outgoing and repeat business, with visual progress at each stage. Management can see leads, negotiations and purchase order status in real time.</p><p class="t"><b>Built with</b> SQL, Looker Studio, Google Sheets</p></div></article>
+<article class="pj"><div><h3>Factory-wide flow management system</h3><small>Takkar Polychem</small></div><div><p>One automated environment for production planning, stock monitoring, quality testing, dispatch and sales reporting, with WhatsApp flows for client communication and CRM follow-ups.</p><p class="t"><b>Built with</b> Google Apps Script, AppSheet, JavaScript, HTML, WhatsApp Cloud API</p></div></article>
+</div></section>
+
+<style>.xp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 48px}.xp ul{list-style:none;padding:0}.xp li{padding:12px 0;border-top:1px solid var(--line)}.xp h3{margin-bottom:14px}.xp small{margin-top:2px}.tl{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:12px 24px;margin:40px 0 0;padding-top:24px;border-top:1px solid var(--line)}.tl dt{font-weight:600}.tl dd{margin:0}@media(max-width:560px){.tl{grid-template-columns:minmax(0,1fr);gap:2px}.tl dd{margin-bottom:12px}}</style>
+<section class="band" id="background"><div class="in"><h2>Background</h2><div class="xp">
+<div><h3>Experience</h3><ul><li><b>Dadu Enterprises</b><small>From January 2026</small></li><li><b>Takkar Polychem</b>, MIS analyst and developer<small>From January 2024</small></li></ul></div>
+<div><h3>Education</h3><ul><li><b>Master of Operational Research</b><br>University of Delhi<small>2022 to 2024</small></li><li><b>B.Sc. Mathematics</b><br>Indira Gandhi University<small>2019 to 2022</small></li></ul></div>
+<div><h3>Certificates</h3><ul><li><b>SQL, Basic and Intermediate</b><small>HackerRank</small></li><li><b>Data Analysis with Python</b><small>IBM</small></li><li><b>Linear Regression for Business Statistics</b><small>Coursera</small></li></ul></div>
+</div>
+<dl class="tl"><dt>Automation</dt><dd>Google Apps Script, AppSheet, WhatsApp Cloud API</dd><dt>Reporting</dt><dd>Excel, Google Sheets, Looker Studio, Power BI</dd><dt>Data and code</dt><dd>SQL, MySQL, SQL Server, Python, JavaScript, HTML</dd></dl></div></section>
+
+<style>.ct{background:var(--navy);color:#fff}.ct .in{display:grid;gap:18px;justify-items:start}.ct h2{margin:0}.ct p{max-width:56ch;color:#d5def2}.ct .m{font-size:clamp(19px,2.6vw,26px);font-weight:600;overflow-wrap:anywhere}.ct .btn{background:#fff;color:#0b1f4b}.ct a:focus-visible,.ct button:focus-visible{outline-color:#fff}.rw{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}</style>
+<section class="band ct" id="contact"><div class="in"><h2>Discuss a project</h2><p>Please share your current process, the files or applications you use, and the result you need.</p>
+<a class="m" href="mailto:nisha.du.or.24@gmail.com">nisha.du.or.24@gmail.com</a><div class="rw"><button class="btn" id="copy">Copy email address</button><a href="https://www.linkedin.com/in/nisha-yadav-a74867260">LinkedIn profile</a></div></div></section>
+<script>{
+const $=i=>document.getElementById(i),S=['Enquiry','Confirmed','Production','Dispatch','Delivered'];
+const D=[['SO-101','Sample Traders',1],['SO-102','Demo Cables',2],['SO-103','Example Plastics',0],['SO-104','Test Industries',3],['SO-105','Model Polymers',2]];
+let s=D.map(d=>d[2]);
+const draw=()=>{
+$('bars').innerHTML=S.map((n,i)=>`<div><b>${s.filter(x=>x===i).length}</b>${n}</div>`).join('');
+$('orders').innerHTML=D.map((d,i)=>`<div class="or"><div><b>${d[0]}</b><span>${d[1]}</span></div><div>${S[s[i]]}<div class="st">${S.map((_,k)=>`<i class="${k<=s[i]?'on':''}"></i>`).join('')}</div></div><button id="o${i}" data-i="${i}" aria-label="Move ${d[0]} to next stage" ${s[i]>3?'disabled':''}>${s[i]>3?'Complete':'Next stage'}</button></div>`).join('')};
+$('orders').onclick=e=>{const b=e.target.closest('button');if(b){s[b.dataset.i]++;draw();$(b.id).focus()}};
+$('reset').onclick=()=>{s=D.map(d=>d[2]);draw()};
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('nisha.du.or.24@gmail.com');b.textContent='Email address copied'}catch{b.textContent='Select the address above to copy'}};
+const h=window.claude?.hot;h?.snapshot?.(()=>({s}));const go=d=>{if(Array.isArray(d?.s)&&d.s.length===D.length)s=d.s;draw()};h?.ready?h.ready(go):go(h?.data);
+}</script></body></html>
